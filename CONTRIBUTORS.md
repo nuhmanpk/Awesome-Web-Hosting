@@ -33,8 +33,9 @@ Everyone who has added, updated or fixed a listing.
 Everyone who starred the repo. Star it to show up here.
 
 <!-- STAR_WALL_START -->
-<sub>260 people</sub>
+<sub>261 people</sub>
 
+<a href="https://github.com/scottchoi14" title="scottchoi14"><img src="https://avatars.githubusercontent.com/u/330132954?v=4&s=64" width="48" height="48" alt="scottchoi14" /></a>
 <a href="https://github.com/tadeucbm" title="tadeucbm"><img src="https://avatars.githubusercontent.com/u/73614098?v=4&s=64" width="48" height="48" alt="tadeucbm" /></a>
 <a href="https://github.com/chandanmendiratta" title="chandanmendiratta"><img src="https://avatars.githubusercontent.com/u/71848326?v=4&s=64" width="48" height="48" alt="chandanmendiratta" /></a>
 <a href="https://github.com/WikioApps" title="WikioApps"><img src="https://avatars.githubusercontent.com/u/336784623?v=4&s=64" width="48" height="48" alt="WikioApps" /></a>
@@ -302,8 +303,9 @@ Everyone who starred the repo. Star it to show up here.
 ## 🍴 Fork Wall
 
 <!-- FORK_WALL_START -->
-<sub>58 people</sub>
+<sub>59 people</sub>
 
+<a href="https://github.com/nida" title="nida"><img src="https://avatars.githubusercontent.com/u/83290?v=4&s=64" width="48" height="48" alt="nida" /></a>
 <a href="https://github.com/ademar" title="ademar"><img src="https://avatars.githubusercontent.com/u/140796?v=4&s=64" width="48" height="48" alt="ademar" /></a>
 <a href="https://github.com/khoneh011" title="khoneh011"><img src="https://avatars.githubusercontent.com/u/335502625?v=4&s=64" width="48" height="48" alt="khoneh011" /></a>
 <a href="https://github.com/fcl11" title="fcl11"><img src="https://avatars.githubusercontent.com/u/270169395?v=4&s=64" width="48" height="48" alt="fcl11" /></a>
