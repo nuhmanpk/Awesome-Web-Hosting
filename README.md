@@ -193,6 +193,7 @@ Free hosting built and run by **solo devs and small hobby teams**. Made somethin
 
 | Service | Description | Free Tier Highlights |
 |---|---|---|
+| [DropHost](https://drophost.pages.dev/) | Publish static sites from a folder or ZIP and collect HTML form replies in a browser-managed inbox. | 25 active sites per browser, 150 files and 25 MB per deploy, 10 MB per file, 1,000 form submissions per month. |
 | [droply](https://droply.so) | Upload an HTML file, a zipped static site, a PDF or other files and get a link on a droply.page subdomain. Publish from the browser, a CLI, a REST API or an MCP connector for Claude and ChatGPT. | 1 project, 10 MB, 5,000 visits/month, droply badge on free pages; 24-hour links without an account. |
 
 **Built a free host?** [Add yours](CONTRIBUTING.md#-indie--hobby-projects): one row, in alphabetical order, via a pull request.
