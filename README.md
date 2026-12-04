@@ -82,6 +82,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [Pagehaus](https://pagehaus.app) | Hosting for plain HTML sites: upload in the browser, over SFTP, with a CLI, or from Claude and ChatGPT over MCP. Server Side Includes, contact forms, Markdown blog. | 1 site, 250 MB, 20 GB/mo traffic, 50 form messages/mo, HTTPS on pagehaus.site; no card. |
 | [Pagekite](https://pagekite.net) | Local tunnel hosting. | 1 site. |
 | [PandaStack](https://www.pandastack.io) | Static + containers. | 1 site free. |
+| [PreviewShip](https://previewship.com) | Instant hosting for HTML, Markdown, PDF, and static build folders (dist/build/out) with fixed shareable HTTPS URLs, CLI, and MCP server. | 1 project, 5 deploys/day, 15 MB upload, 3-day retention, no card; 24h no-signup guest preview. |
 | [Read the Docs](https://readthedocs.org) | Docs hosting. | Unlimited projects. |
 | [Reliant](https://reliantlabs.io) | Static site and SPA hosting on a CDN, deployed with the open-source forge CLI. | Any number of static sites in one organization per person; 1 GiB per site, 10 GiB storage and 10 GiB traffic/mo in total; no card. Deploys without an account stay live 72 hours unless claimed. |
 | [Shipvela](https://shipvela.com) | Static site hosting from GitHub or the CLI. | 3 projects, 20 publishes/mo, custom domains and HTTPS; no card. |
