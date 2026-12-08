@@ -46,10 +46,10 @@ Not sure where to start? Popular picks by use case:
 | [🌐 Static Site Hosting](#-static-site-hosting) | 32 |
 | [🔧 Full-Stack Platforms](#-full-stack-platforms) | 29 |
 | [⚡ Serverless & Edge](#-serverless--edge) | 3 |
-| [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 7 |
+| [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
 | [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 6 |
 | [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 3 |
-| **Total** | **80** |
+| **Total** | **81** |
 <!-- CATEGORY_STATS_END -->
 
 ---
