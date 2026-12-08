@@ -161,6 +161,7 @@ Virtual machines and cloud credits. Most need a credit card.
 | [Linode (Akamai)](https://linode.com) | Shared CPU VPS. | $100 credit. |
 | [Microsoft Azure](https://azure.microsoft.com) | App Service & VM. | 12-month free. |
 | [Oracle Cloud](https://oracle.com/cloud) | Always Free VMs. | 4 ARM instances. |
+| [Simafri](https://www.simafri.com/en/free-vps/) | VPS infrastructure. | 0.5 vCPU, 512 MB RAM, 5 GB NVMe, no card; 1 per domain, waitlist, site credit required. |
 | [Vultr](https://vultr.com) | Cloud compute. | $100 credit. |
 
 <div align="right"><a href="#top">↑ Back to top</a></div>
