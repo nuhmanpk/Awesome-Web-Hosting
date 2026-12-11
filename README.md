@@ -47,9 +47,9 @@ Not sure where to start? Popular picks by use case:
 | [🔧 Full-Stack Platforms](#-full-stack-platforms) | 29 |
 | [⚡ Serverless & Edge](#-serverless--edge) | 3 |
 | [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
-| [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 6 |
-| [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 4 |
-| **Total** | **82** |
+| [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 7 |
+| [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 3 |
+| **Total** | **81** |
 <!-- CATEGORY_STATS_END -->
 
 ---
@@ -179,6 +179,7 @@ Visual site and app builders with hosting included.
 | [Benchlight](https://benchlight.dev) | Website builder and host for small businesses; also works from Claude. | 1 site up to 10 MB on a benchlight.page address with a small credit, no card. Custom domains are paid. |
 | [Bubble](https://bubble.io) | No-code app builder. | Unlimited apps. |
 | [Figment.so](https://figment.so/) | Figma-to-website publishing plugin. | Free figment.so subdomain hosting with a badge; no card required. Custom domains and HTML/CSS export are paid. |
+| [Krut AI](https://krut.ai) | AI app builder: describe a web app in plain English and it builds and hosts a full-stack Next.js app with sign-in and a PostgreSQL database. | 1 published app with HTTPS on a krut.ai address or your own domain (custom domain included), plus a ₹1,000 welcome credit and a daily building allowance. |
 | [Tilda](https://tilda.cc) | Block-based builder. | 1 site, 50 pages. |
 | [Versoly](https://versoly.com) | SaaS site builder. | Unlimited sites (no custom domain). |
 | [Wix](https://wix.com) | Drag-drop builder. | 500 MB storage. |
