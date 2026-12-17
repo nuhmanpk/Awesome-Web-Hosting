@@ -60,6 +60,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 
 | Service | Description | Free Tier Highlights |
 |---|---|---|
+| [AnyShare](https://anyshare.ai) | Drop a file, folder or zip and get a shareable page (HTML, Markdown, PDF, React). REST API, CLI and MCP server for AI agents. | Free, no signup to share; links last 30 days with a free account. |
 | [BrewPage](https://brewpage.app) | Instant hosting for HTML, Markdown, JSON, key-value data, files and multi-file static sites. REST API + MCP server (AI/agent-friendly). | Free, no signup, fast. |
 | [Cloudflare Pages](https://pages.cloudflare.com) | JAMstack with edge. | Unlimited sites, unlimited bandwidth. |
 | [Codeberg Pages](https://codeberg.org) | Gitea hosting. | Unlimited repos. |
