@@ -44,7 +44,7 @@ Not sure where to start? Popular picks by use case:
 | Category | Services |
 |---|---:|
 | [🌐 Static Site Hosting](#-static-site-hosting) | 33 |
-| [🔧 Full-Stack Platforms](#-full-stack-platforms) | 29 |
+| [🔧 Full-Stack Platforms](#-full-stack-platforms) | 30 |
 | [⚡ Serverless & Edge](#-serverless--edge) | 3 |
 | [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
 | [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 7 |
@@ -111,6 +111,7 @@ Backends, databases, PHP, Docker, bots — anything that needs a running server.
 | [Cloady](https://cloady.com) | App and database hosting from GitHub, Docker images, folders or templates. | ⚠️ **1-month trial only** (ongoing free tier paused): first small app, once per account. 0.5 vCPU, 1 GB RAM, 5 GB SSD, 100 GB traffic. No card to start; paid after the trial or above the limits. |
 | [Dada Cloud](https://cloud.dada-tuda.ru/?utm_source=awesome_webhosting) | Git-push PaaS for Next.js, FastAPI, static & Docker, ruble-native billing for RU devs. | 1 app, 1 DB, 1GB, 1 domain. |
 | [Deplexo](https://deplexo.com) | PaaS hosting. | 1 app free. |
+| [Deployka](https://deployka.dev) | Telegram, Discord and WhatsApp bot and small Python/Node.js app hosting from a ZIP or GitHub, with HTTPS, logs and a persistent /data disk. | Free Nano: 1 project, 128 MB RAM, 256 MB disk, up to 30 days, no card; the slot is released after 7 idle days. |
 | [FadeHost](https://fadehost.com/app-hosting/) | Discord and Telegram bot and app hosting with GitHub deploy. | 256 MB app, runs around the clock, web address sleeps when idle, no card. |
 | [Fenix Web Server](https://fenixwebserver.com) | Local-to-public. | Unlimited hosts. |
 | [Firebase](https://firebase.google.com) | Hosting + DB. | 10 GB transfer. |
