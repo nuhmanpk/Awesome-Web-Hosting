@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-96%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-76-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-94%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-85-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-02 01:07 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-20 16:43 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **70** | **0** | **3** | **0** | **2** | **1** | **0** |
+| **77** | **0** | **3** | **0** | **4** | **1** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -31,15 +31,18 @@ These services did not return a clean response. Please verify before relying on 
 | [Vultr](https://vultr.com) | ☁️ VPS & Cloud Infrastructure | 🛡️ Blocked | `403` | Site is up but refused the automated check (bot protection). |
 | [Drive to Web](https://drv.tw) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Fenix Web Server](https://fenixwebserver.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
-| [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⏱️ Timeout | `000` | No response within 20 seconds, twice. |
+| [Pagekite](https://pagekite.net) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
+| [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
+| [Deployka](https://deployka.dev) | 🔧 Full-Stack Platforms | ⏱️ Timeout | `000` | No response within 20 seconds, twice. |
 
 ## 🗂️ By Category
 
 <details>
-<summary><b>🌐 Static Site Hosting</b> — ⚠️ 30/31 online</summary>
+<summary><b>🌐 Static Site Hosting</b> — ⚠️ 31/33 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
+| [AnyShare](https://anyshare.ai) | 🟢 Online | `200` |
 | [BrewPage](https://brewpage.app) | 🟢 Online | `200` |
 | [Cloudflare Pages](https://pages.cloudflare.com) | 🟢 Online | `200` |
 | [Codeberg Pages](https://codeberg.org) | 🟢 Online | `200` |
@@ -60,8 +63,9 @@ These services did not return a clean response. Please verify before relying on 
 | [Nippy](https://nippy.host) | 🟢 Online | `200` |
 | [OneClickLive](https://oneclicklive.app) | 🟢 Online | `200` |
 | [Pagehaus](https://pagehaus.app) | 🟢 Online | `200` |
-| [Pagekite](https://pagekite.net) | 🟢 Online | `200` |
+| [Pagekite](https://pagekite.net) | ⚠️ Error | `000` |
 | [PandaStack](https://www.pandastack.io) | 🟢 Online | `200` |
+| [PreviewShip](https://previewship.com) | 🟢 Online | `200` |
 | [Read the Docs](https://readthedocs.org) | 🟢 Online | `200` |
 | [Reliant](https://reliantlabs.io) | 🟢 Online | `200` |
 | [Shipvela](https://shipvela.com) | 🟢 Online | `200` |
@@ -75,7 +79,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 25/28 online</summary>
+<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 26/30 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -86,6 +90,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Cloady](https://cloady.com) | 🛡️ Blocked | `403` |
 | [Dada Cloud](https://cloud.dada-tuda.ru/?utm_source=awesome_webhosting) | 🟢 Online | `200` |
 | [Deplexo](https://deplexo.com) | 🟢 Online | `200` |
+| [Deployka](https://deployka.dev) | ⏱️ Timeout | `000` |
 | [FadeHost](https://fadehost.com/app-hosting/) | 🟢 Online | `200` |
 | [Fenix Web Server](https://fenixwebserver.com) | ⚠️ Error | `000` |
 | [Firebase](https://firebase.google.com) | 🟢 Online | `200` |
@@ -96,11 +101,12 @@ These services did not return a clean response. Please verify before relying on 
 | [Heroku](https://heroku.com) | 🟢 Online | `200` |
 | [InfinityFree](https://infinityfree.net) | 🟢 Online | `200` |
 | [Light Cloud](https://light-cloud.com) | 🟢 Online | `200` |
+| [Nife](https://nife.io) | 🟢 Online | `200` |
 | [Pantheon](https://pantheon.io) | 🟢 Online | `200` |
 | [Peon](https://peon.sh) | 🟢 Online | `200` |
 | [Prisma](https://www.prisma.io/) | 🟢 Online | `200` |
 | [Qoddi](https://qoddi.com) | 🟢 Online | `200` |
-| [Raven Host](https://ravenhost.space) | ⏱️ Timeout | `000` |
+| [Raven Host](https://ravenhost.space) | ⚠️ Error | `000` |
 | [Render](https://render.com) | 🟢 Online | `200` |
 | [SnapDeploy](https://snapdeploy.dev) | 🟢 Online | `200` |
 | [SourceForge](https://sourceforge.net) | 🟢 Online | `200` |
@@ -122,7 +128,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>☁️ VPS & Cloud Infrastructure</b> — ⚠️ 5/7 online</summary>
+<summary><b>☁️ VPS & Cloud Infrastructure</b> — ⚠️ 6/8 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -132,18 +138,20 @@ These services did not return a clean response. Please verify before relying on 
 | [Linode (Akamai)](https://linode.com) | 🟢 Online | `200` |
 | [Microsoft Azure](https://azure.microsoft.com) | 🟢 Online | `200` |
 | [Oracle Cloud](https://oracle.com/cloud) | 🛡️ Blocked | `403` |
+| [Simafri](https://www.simafri.com/en/free-vps/) | 🟢 Online | `200` |
 | [Vultr](https://vultr.com) | 🛡️ Blocked | `403` |
 
 </details>
 
 <details>
-<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 6/6 online</summary>
+<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 7/7 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
 | [Benchlight](https://benchlight.dev) | 🟢 Online | `200` |
 | [Bubble](https://bubble.io) | 🟢 Online | `200` |
 | [Figment.so](https://figment.so/) | 🟢 Online | `200` |
+| [Krut AI](https://krut.ai) | 🟢 Online | `200` |
 | [Tilda](https://tilda.cc) | 🟢 Online | `200` |
 | [Versoly](https://versoly.com) | 🟢 Online | `200` |
 | [Wix](https://wix.com) | 🟢 Online | `200` |
@@ -151,11 +159,14 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🧪 Indie & Hobby Projects</b> — ✅ 1/1 online</summary>
+<summary><b>🧪 Indie & Hobby Projects</b> — ✅ 4/4 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
+| [DropHost](https://drophost.pages.dev/) | 🟢 Online | `200` |
 | [droply](https://droply.so) | 🟢 Online | `200` |
+| [Handoff](https://handoff.host) | 🟢 Online | `200` |
+| [Stacktree](https://stacktr.ee) | 🟢 Online | `200` |
 
 </details>
 
