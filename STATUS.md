@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-94%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-85-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-96%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-107-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-20 16:43 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-20 16:57 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **77** | **0** | **3** | **0** | **4** | **1** | **0** |
+| **100** | **0** | **3** | **0** | **4** | **0** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -33,16 +33,16 @@ These services did not return a clean response. Please verify before relying on 
 | [Fenix Web Server](https://fenixwebserver.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Pagekite](https://pagekite.net) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
-| [Deployka](https://deployka.dev) | 🔧 Full-Stack Platforms | ⏱️ Timeout | `000` | No response within 20 seconds, twice. |
 
 ## 🗂️ By Category
 
 <details>
-<summary><b>🌐 Static Site Hosting</b> — ⚠️ 31/33 online</summary>
+<summary><b>🌐 Static Site Hosting</b> — ⚠️ 34/36 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
 | [AnyShare](https://anyshare.ai) | 🟢 Online | `200` |
+| [Azure Static Web Apps](https://learn.microsoft.com/en-us/azure/static-web-apps/quotas) | 🟢 Online | `200` |
 | [BrewPage](https://brewpage.app) | 🟢 Online | `200` |
 | [Cloudflare Pages](https://pages.cloudflare.com) | 🟢 Online | `200` |
 | [Codeberg Pages](https://codeberg.org) | 🟢 Online | `200` |
@@ -57,6 +57,7 @@ These services did not return a clean response. Please verify before relying on 
 | [harvis.dev](https://harvis.dev) | 🟢 Online | `200` |
 | [host-html](https://host-html.com) | 🟢 Online | `200` |
 | [Hostman](https://hostman.com) | 🟢 Online | `200` |
+| [Hugging Face Static Spaces](https://huggingface.co/docs/hub/spaces-overview) | 🟢 Online | `200` |
 | [Kinsta Static Hosting](https://kinsta.com) | 🟢 Online | `200` |
 | [Neocities](https://neocities.org) | 🟢 Online | `200` |
 | [Netlify](https://www.netlify.com) | 🟢 Online | `200` |
@@ -70,6 +71,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Reliant](https://reliantlabs.io) | 🟢 Online | `200` |
 | [Shipvela](https://shipvela.com) | 🟢 Online | `200` |
 | [Snapy](https://snapy.host) | 🟢 Online | `200` |
+| [statichost.eu](https://www.statichost.eu/pricing/) | 🟢 Online | `200` |
 | [Surge](https://surge.sh) | 🟢 Online | `200` |
 | [Telegra.ph](https://telegra.ph) | 🟢 Online | `200` |
 | [Txti](https://txti.es) | 🟢 Online | `200` |
@@ -79,51 +81,63 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 26/30 online</summary>
+<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 36/39 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
 | [AlwaysData](https://www.alwaysdata.com) | 🟢 Online | `200` |
 | [AwardSpace](https://www.awardspace.com) | 🟢 Online | `200` |
+| [Back4app](https://www.back4app.com/pricing/backend-as-a-service) | 🟢 Online | `200` |
 | [blitz.cloud](https://blitz.cloud) | 🟢 Online | `200` |
 | [Bot-Hosting.net](https://bot-hosting.net) | 🟢 Online | `200` |
 | [Cloady](https://cloady.com) | 🛡️ Blocked | `403` |
+| [Convex](https://www.convex.dev/pricing) | 🟢 Online | `200` |
 | [Dada Cloud](https://cloud.dada-tuda.ru/?utm_source=awesome_webhosting) | 🟢 Online | `200` |
 | [Deplexo](https://deplexo.com) | 🟢 Online | `200` |
-| [Deployka](https://deployka.dev) | ⏱️ Timeout | `000` |
+| [Deployka](https://deployka.dev) | 🟢 Online | `200` |
 | [FadeHost](https://fadehost.com/app-hosting/) | 🟢 Online | `200` |
 | [Fenix Web Server](https://fenixwebserver.com) | ⚠️ Error | `000` |
 | [Firebase](https://firebase.google.com) | 🟢 Online | `200` |
 | [FreeFlarum](https://freeflarum.com) | 🟢 Online | `200` |
 | [Freehostia](https://freehostia.com) | 🟢 Online | `200` |
 | [FreeHostingNoAds](https://freehostingnoads.net) | 🟢 Online | `200` |
+| [Gigalixir](https://www.gigalixir.com/pricing) | 🟢 Online | `200` |
 | [HelioHost](https://heliohost.org) | 🟢 Online | `200` |
 | [Heroku](https://heroku.com) | 🟢 Online | `200` |
 | [InfinityFree](https://infinityfree.net) | 🟢 Online | `200` |
+| [Koyeb](https://www.koyeb.com) | 🟢 Online | `200` |
 | [Light Cloud](https://light-cloud.com) | 🟢 Online | `200` |
 | [Nife](https://nife.io) | 🟢 Online | `200` |
+| [Northflank](https://northflank.com/pricing) | 🟢 Online | `200` |
 | [Pantheon](https://pantheon.io) | 🟢 Online | `200` |
 | [Peon](https://peon.sh) | 🟢 Online | `200` |
 | [Prisma](https://www.prisma.io/) | 🟢 Online | `200` |
+| [PythonAnywhere](https://www.pythonanywhere.com/pricing/) | 🟢 Online | `200` |
 | [Qoddi](https://qoddi.com) | 🟢 Online | `200` |
 | [Raven Host](https://ravenhost.space) | ⚠️ Error | `000` |
 | [Render](https://render.com) | 🟢 Online | `200` |
+| [shinyapps.io](https://www.shinyapps.io/) | 🟢 Online | `200` |
 | [SnapDeploy](https://snapdeploy.dev) | 🟢 Online | `200` |
 | [SourceForge](https://sourceforge.net) | 🟢 Online | `200` |
 | [StormKit](https://stormkit.io) | 🟢 Online | `200` |
+| [Streamlit Community Cloud](https://streamlit.io/cloud) | 🟢 Online | `200` |
+| [Supabase](https://supabase.com/pricing) | 🟢 Online | `200` |
 | [Uppcoder](https://portal.uppcoder.com) | 🟢 Online | `200` |
 | [Zenavo](https://www.zenavo.app) | 🟢 Online | `200` |
 
 </details>
 
 <details>
-<summary><b>⚡ Serverless & Edge</b> — ✅ 3/3 online</summary>
+<summary><b>⚡ Serverless & Edge</b> — ✅ 6/6 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
 | [AWS Lambda](https://aws.amazon.com/lambda) | 🟢 Online | `200` |
+| [Azure Functions](https://azure.microsoft.com/en-us/pricing/details/functions/) | 🟢 Online | `200` |
 | [Cloudflare Workers](https://workers.cloudflare.com) | 🟢 Online | `200` |
+| [Fastly Compute](https://www.fastly.com/pricing) | 🟢 Online | `200` |
 | [Firebase Functions](https://firebase.google.com/products/functions) | 🟢 Online | `200` |
+| [Google Cloud Run](https://cloud.google.com/run/pricing) | 🟢 Online | `200` |
 
 </details>
 
@@ -144,17 +158,24 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 7/7 online</summary>
+<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 14/14 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
+| [Anvil](https://anvil.works/pricing) | 🟢 Online | `200` |
+| [Appsmith](https://www.appsmith.com/pricing) | 🟢 Online | `200` |
 | [Benchlight](https://benchlight.dev) | 🟢 Online | `200` |
 | [Bubble](https://bubble.io) | 🟢 Online | `200` |
+| [Carrd](https://carrd.co) | 🟢 Online | `200` |
 | [Figment.so](https://figment.so/) | 🟢 Online | `200` |
+| [Framer](https://www.framer.com/pricing) | 🟢 Online | `200` |
 | [Krut AI](https://krut.ai) | 🟢 Online | `200` |
+| [Retool](https://retool.com/pricing) | 🟢 Online | `200` |
 | [Tilda](https://tilda.cc) | 🟢 Online | `200` |
 | [Versoly](https://versoly.com) | 🟢 Online | `200` |
+| [Webflow](https://webflow.com/pricing) | 🟢 Online | `200` |
 | [Wix](https://wix.com) | 🟢 Online | `200` |
+| [WordPress.com](https://wordpress.com/support/space-upgrade/) | 🟢 Online | `200` |
 
 </details>
 
