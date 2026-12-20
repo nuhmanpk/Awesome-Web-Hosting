@@ -8,16 +8,6 @@ const categories = {
   'No-Code & Low-Code Builders': ['No-code', 'blocks'],
   'Indie & Hobby Projects': ['Indie & Hobby', 'flask-conical']
 };
-const brands = {
-  'Vercel': ['vercel', '#101014'], 'Cloudflare Pages': ['cloudflare', '#f58220'],
-  'Netlify': ['netlify', '#00b8b0'], 'GitHub Pages': ['github', '#15141a'],
-  'Render': ['render', '#101014'], 'Firebase': ['firebase', '#ff9900'],
-  'Cloudflare Workers': ['cloudflare', '#f58220'], 'Google Cloud': ['googlecloud', '#4285f4'],
-  'GitLab Pages': ['gitlab', '#f76020'], 'Codeberg Pages': ['codeberg', '#2185d0'],
-  'DigitalOcean App Platform': ['digitalocean', '#0080ff'], 'Kinsta Static Hosting': ['kinsta', '#5638cb'],
-  'Prisma': ['prisma', '#162139'], 'Vultr': ['vultr', '#007bfc'],
-  'Wix': ['wix', '#121212'], 'Read the Docs': ['readthedocs', '#333']
-};
 const providers = [];
 const checks = new Map();
 const search = $('input');
@@ -79,17 +69,32 @@ function addFilter(group) {
   $('#filters').append(button);
 }
 
+function providerLogo(name, url) {
+  const logo = element('span', name[0], 'logo');
+  const host = encodeURIComponent(new URL(url).hostname);
+  const image = new Image();
+  image.alt = '';
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  image.referrerPolicy = 'no-referrer';
+  image.onload = () => {
+    logo.classList.add('loaded');
+    logo.replaceChildren(image);
+  };
+  image.onerror = () => {
+    image.onerror = () => image.remove();
+    image.src = 'https://icons.duckduckgo.com/ip3/' + host + '.ico';
+  };
+  image.src = 'https://www.google.com/s2/favicons?domain=' + host + '&sz=64';
+  logo.append(image);
+  return logo;
+}
+
 function makeCard(provider, showStatus) {
   const {name, url, group, description, tier} = provider;
   const card = element('article', '');
   const head = element('div', '', 'head');
-  const logo = element('span', name[0], 'logo');
-  const brand = brands[name];
-  if (brand) {
-    logo.innerHTML = icon(brand[0]);
-    logo.classList.add('solid');
-    logo.style.color = brand[1];
-  }
+  const logo = providerLogo(name, url);
   const link = element('a', name);
   link.href = url;
   link.target = '_blank';

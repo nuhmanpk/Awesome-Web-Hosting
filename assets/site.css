@@ -20,7 +20,7 @@ button:hover,a:hover{color:var(--accent)}
 svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
 .solid,.solid svg{fill:currentColor;stroke:none}
 .wrap{width:min(1160px,90%);margin:auto}
-.bar,.brand,nav,nav a,button,.github,.search,#filters,.tools,h2,.views,.sort,.head,h3 a,.foot,.status,footer{
+.bar,.brand,nav,nav a,button,.github,.sponsor,.search,#filters,.tools,h2,.views,.sort,.head,h3 a,.foot,.status,footer{
   display:flex;align-items:center;gap:9px
 }
 header{background:var(--surface);border-bottom:1px solid var(--line)}
@@ -33,19 +33,22 @@ nav [aria-current]{color:var(--accent);font-weight:650}
 nav [aria-current]:after{content:'';position:absolute;bottom:-1px;width:100%;height:3px;border-radius:3px;background:var(--accent)}
 #theme{padding:7px}
 #theme svg{width:21px;height:21px}
+.sponsor{gap:7px}
+.sponsor svg{color:#db3983}
+.dark .sponsor svg{color:#ff84bf}
+.sponsor:hover svg{fill:currentColor}
+header .sponsor{border:1px solid var(--line);border-radius:10px;padding:9px 13px;font-size:14px;font-weight:600}
 .github{background:var(--ink);color:var(--surface);font-weight:600;font-size:14px;border-radius:10px;padding:10px 16px}
 .github:hover{background:#6343e9;color:white}
 .hero{position:relative;overflow:hidden;background:linear-gradient(108deg,var(--hero),var(--bg) 49%,var(--hero));border-bottom:1px solid var(--line)}
 .hero:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#8266ef15 1px,transparent 1px),linear-gradient(90deg,#8266ef15 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(90deg,transparent 30%,black)}
 .hero .wrap{position:relative}
 .intro{position:relative;padding:54px 0 58px;width:57%}
-.eyebrow{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:12px;letter-spacing:1.55px;text-transform:uppercase;font-weight:700}
-.eyebrow svg{fill:var(--soft);stroke-width:2.2}
+.eyebrow{color:var(--accent);font-size:12px;letter-spacing:1.55px;text-transform:uppercase;font-weight:700}
 h1{font-weight:775;word-spacing:.045em;letter-spacing:-.058em;font-size:clamp(42px,5.1vw,70px);line-height:1.14;margin:13px 0 11px}
 em{color:var(--accent);font-style:normal}
 .intro p{font-size:18px;color:var(--text);letter-spacing:-.35px}
 strong{font-weight:650}
-.art{position:absolute;right:0;top:50%;transform:translateY(-50%);width:44%;max-height:98%}
 .search{margin-top:29px;background:var(--surface);padding:0 16px 0 20px;width:min(570px,97%);height:60px;border-radius:14px;border:1px solid #a392ee72;box-shadow:0 5px 16px #4528960c,0 2px 4px #45289608;gap:13px;color:var(--muted)}
 .search:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px #8973ee24}
 .search svg{width:22px;height:22px}
@@ -76,8 +79,9 @@ article{border-radius:17px;background:var(--surface);border:1px solid var(--line
 article:hover{border-color:#aa98f9;box-shadow:0 6px 20px #5038860d}
 .head{gap:13px}
 .logo{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:12px;background:var(--soft);color:var(--accent);font-size:21px;font-weight:700}
-.logo.solid{background:white;border:1px solid #e9e9ef}
-.logo svg{width:29px;height:29px}
+.logo.loaded{background:white;border:1px solid #e9e9ef}
+.logo:not(.loaded) img{opacity:0;position:absolute}
+.logo img{width:29px;height:29px;object-fit:contain}
 h3{font-size:18px;line-height:1.32;letter-spacing:-.55px;font-weight:680}
 h3 a{gap:6px}
 h3 a svg{color:var(--muted);width:16px}
@@ -99,7 +103,7 @@ h3 a svg{color:var(--muted);width:16px}
 #report{margin-bottom:20px}
 #empty{text-align:center;padding:50px 0}
 #empty button{margin:16px auto;color:var(--accent)}
-footer{border-top:1px solid var(--line);padding:25px 0;color:var(--text);font-size:14px;gap:20px}
+footer{flex-wrap:wrap;border-top:1px solid var(--line);padding:25px 0;color:var(--text);font-size:14px;gap:20px}
 footer a:last-child{margin-left:auto}
 @media(max-width:1140px){
   #filters button{padding:9px 12px;font-size:13px}
@@ -116,9 +120,9 @@ footer a:last-child{margin-left:auto}
   .list article{grid-template-columns:1fr auto}
   .list .details{grid-column:1/-1;grid-row:2}
   .intro{width:61%}
-  .art{width:40%}
   .brand{font-size:17px}
-  .github span{display:none}
+  .github span,.sponsor span{display:none}
+  header .sponsor{padding:9px}
   .github{padding:10px}
 }
 @media(max-width:760px){
@@ -129,7 +133,6 @@ footer a:last-child{margin-left:auto}
   .intro{width:100%;padding:36px 0 30px}
   .intro p{max-width:57%;font-size:15px}
   h1{font-size:6vw}
-  .art{top:36%;width:39%}
   .search{width:100%;height:53px;padding:0 12px;gap:7px;margin-top:23px}
   kbd{display:none}
   #filters{padding:20px 0}
@@ -143,8 +146,7 @@ footer a:last-child{margin-left:auto}
 }
 @media(max-width:610px){
   .grid,.list{grid-template-columns:minmax(0,1fr)}
-  .art{width:47%;right:-4%;top:34%}
-  .eyebrow{font-size:10px;letter-spacing:1px;gap:4px}
+  .eyebrow{font-size:10px;letter-spacing:1px}
   .intro{padding-top:24px}
   .intro p{max-width:none;font-size:14px;letter-spacing:-.25px}
   h1{max-width:62%;font-size:clamp(32px,9.1vw,47px);line-height:1.05;margin:9px 0 19px}
@@ -155,14 +157,20 @@ footer a:last-child{margin-left:auto}
   .views,.sort{height:35px}
   .list article{display:flex;align-items:stretch;gap:9px;padding:13px}
   .list .logo{width:30px;height:30px;font-size:16px}
-  .list .logo svg{width:21px;height:21px}
+  .list .logo img{width:21px;height:21px}
   .list .foot{flex-direction:row;align-items:center}
   .list .tier{margin-top:3px}
   footer{font-size:12px;gap:12px}
 }
-@media(max-width:360px){
-  .bar{gap:5px}
+@media(max-width:420px){
+  .bar{gap:5px;width:94%}
   .brand{font-size:15px}
+  footer .sponsor{order:1;width:100%}
+}
+@media(max-width:360px){
+  .brand img{width:22px;height:22px}
+  .github,#theme{padding:6px}
+  header .sponsor{padding:5px}
   input::placeholder{font-size:13px}
   .tools{gap:5px}
   h2{font-size:17px}

@@ -12,7 +12,7 @@
 [![Visits](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnuhmanpk%2FAwesome-Web-Hosting&countColor=%23007EC6&label=Visits&style=flat-square)](https://github.com/nuhmanpk/Awesome-Web-Hosting)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-[Quick Pick](#-quick-pick) · [Categories](#-categories) · [Live Status](STATUS.md) · [Contribute](#-contributing) · [Contributors](CONTRIBUTORS.md) · [Get Featured](#-get-your-service-listed)
+[Browse the directory](https://nuhmanpk.github.io/awesome-web-hosting/) · [Quick Pick](#-quick-pick) · [Categories](#-categories) · [Live Status](STATUS.md) · [Contribute](#-contributing) · [Contributors](CONTRIBUTORS.md) · [Get Featured](#-get-your-service-listed)
 
 </div>
 
@@ -43,13 +43,13 @@ Not sure where to start? Popular picks by use case:
 <!-- CATEGORY_STATS_START -->
 | Category | Services |
 |---|---:|
-| [🌐 Static Site Hosting](#-static-site-hosting) | 33 |
-| [🔧 Full-Stack Platforms](#-full-stack-platforms) | 30 |
-| [⚡ Serverless & Edge](#-serverless--edge) | 3 |
+| [🌐 Static Site Hosting](#-static-site-hosting) | 36 |
+| [🔧 Full-Stack Platforms](#-full-stack-platforms) | 39 |
+| [⚡ Serverless & Edge](#-serverless--edge) | 6 |
 | [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
-| [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 7 |
+| [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 14 |
 | [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 4 |
-| **Total** | **85** |
+| **Total** | **107** |
 <!-- CATEGORY_STATS_END -->
 
 ---
@@ -61,6 +61,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | Service | Description | Free Tier Highlights |
 |---|---|---|
 | [AnyShare](https://anyshare.ai) | Drop a file, folder or zip and get a shareable page (HTML, Markdown, PDF, React). REST API, CLI and MCP server for AI agents. | Free, no signup to share; links last 30 days with a free account. |
+| [Azure Static Web Apps](https://learn.microsoft.com/en-us/azure/static-web-apps/quotas) | Static sites with Git-based deployments. | 100 GB bandwidth/month, 500 MB across environments, 2 custom domains. |
 | [BrewPage](https://brewpage.app) | Instant hosting for HTML, Markdown, JSON, key-value data, files and multi-file static sites. REST API + MCP server (AI/agent-friendly). | Free, no signup, fast. |
 | [Cloudflare Pages](https://pages.cloudflare.com) | JAMstack with edge. | Unlimited sites, unlimited bandwidth. |
 | [Codeberg Pages](https://codeberg.org) | Gitea hosting. | Unlimited repos. |
@@ -75,6 +76,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [harvis.dev](https://harvis.dev) | Zero-setup static hosting: run npx harvis or drag a folder in and get a live URL in seconds. CLI, drag-and-drop, HTTP API and MCP server for AI agents; built-in form handling. | Free for small sites, no signup for first deploy. |
 | [host-html](https://host-html.com) | API-first hosting site for static HTML pages, with password protection, analytics and other paid features. | 5 sites, 1 MB storage per site, no card. |
 | [Hostman](https://hostman.com) | Git-based hosting. | 3 static sites. |
+| [Hugging Face Static Spaces](https://huggingface.co/docs/hub/spaces-overview) | Host HTML and JavaScript demos. | Static Spaces are free. Gradio and Docker Spaces require a paid plan. |
 | [Kinsta Static Hosting](https://kinsta.com) | Premium static CDN. | 100 sites. |
 | [Neocities](https://neocities.org) | Retro static hosting. | 1 GB storage. |
 | [Netlify](https://www.netlify.com) | Automate modern web projects. | Unlimited sites, 100 GB/mo bandwidth. |
@@ -88,6 +90,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [Reliant](https://reliantlabs.io) | Static site and SPA hosting on a CDN, deployed with the open-source forge CLI. | Any number of static sites in one organization per person; 1 GiB per site, 10 GiB storage and 10 GiB traffic/mo in total; no card. Deploys without an account stay live 72 hours unless claimed. |
 | [Shipvela](https://shipvela.com) | Static site hosting from GitHub or the CLI. | 3 projects, 20 publishes/mo, custom domains and HTTPS; no card. |
 | [Snapy](https://snapy.host) | Drop a file, an HTML page, or a zipped static site (React/Next export) and get a clean public link. Single files and AI-generated pages too. | No signup, 100 MB/file, links persist by default. |
+| [statichost.eu](https://www.statichost.eu/pricing/) | European hosting for static sites. | 1 site, 10 GB bandwidth, 100 build minutes. No card required. |
 | [Surge](https://surge.sh) | CLI static deploy. | Unlimited sites. |
 | [Telegra.ph](https://telegra.ph) | Instant Markdown pages. | Unlimited posts. |
 | [Txti](https://txti.es) | Markdown pages. | Unlimited pages. |
@@ -106,9 +109,11 @@ Backends, databases, PHP, Docker, bots — anything that needs a running server.
 |---|---|---|
 | [AlwaysData](https://www.alwaysdata.com) | Multi-language hosting. | 1 GB storage. |
 | [AwardSpace](https://www.awardspace.com) | PHP/MySQL hosting. | 1 GB storage. |
+| [Back4app](https://www.back4app.com/pricing/backend-as-a-service) | Managed Parse backend with APIs and file storage. | 25,000 requests, 250 MB database, 1 GB files and 1 GB transfer. |
 | [blitz.cloud](https://blitz.cloud) | Docker, GitHub and App Store deploys, hosted in the EU. | 5 apps, 512 MB RAM, 10 GB storage, 1 database with nightly backups, no card, sleeps after 30 min idle. |
 | [Bot-Hosting.net](https://bot-hosting.net) | Bot, app, website and database hosting with GitHub deploy, hosted in the EU. | 1 deployment (bot, app or database), 256 MB RAM, 512 MB storage, no card, no sleep. One click every 4 days keeps it alive, nothing is deleted if you miss it. |
 | [Cloady](https://cloady.com) | App and database hosting from GitHub, Docker images, folders or templates. | ⚠️ **1-month trial only** (ongoing free tier paused): first small app, once per account. 0.5 vCPU, 1 GB RAM, 5 GB SSD, 100 GB traffic. No card to start; paid after the trial or above the limits. |
+| [Convex](https://www.convex.dev/pricing) | Real-time database and TypeScript backend functions. | 1 million function calls/month and 0.5 GB database storage. |
 | [Dada Cloud](https://cloud.dada-tuda.ru/?utm_source=awesome_webhosting) | Git-push PaaS for Next.js, FastAPI, static & Docker, ruble-native billing for RU devs. | 1 app, 1 DB, 1GB, 1 domain. |
 | [Deplexo](https://deplexo.com) | PaaS hosting. | 1 app free. |
 | [Deployka](https://deployka.dev) | Telegram, Discord and WhatsApp bot and small Python/Node.js app hosting from a ZIP or GitHub, with HTTPS, logs and a persistent /data disk. | Free Nano: 1 project, 128 MB RAM, 256 MB disk, up to 30 days, no card; the slot is released after 7 idle days. |
@@ -118,20 +123,27 @@ Backends, databases, PHP, Docker, bots — anything that needs a running server.
 | [FreeFlarum](https://freeflarum.com) | Forum hosting. | 250 users. |
 | [Freehostia](https://freehostia.com) | cPanel hosting. | 250 MB storage. |
 | [FreeHostingNoAds](https://freehostingnoads.net) | PHP hosting. | Unlimited bandwidth. |
+| [Gigalixir](https://www.gigalixir.com/pricing) | Elixir and Phoenix app hosting with PostgreSQL. | 1 replica with 0.5 GB RAM, 10,000 database rows. Card required. Sleeps after 30 days without a deploy. |
 | [HelioHost](https://heliohost.org) | Non-profit hosting. | 1 GB storage. |
 | [Heroku](https://heroku.com) | PaaS hosting. | Eco dynos. |
 | [InfinityFree](https://infinityfree.net) | PHP/MySQL hosting. | 5 GB disk. |
+| [Koyeb](https://www.koyeb.com) | Run a containerized web service. | 1 free instance per organization, 512 MB RAM, 0.1 vCPU. Sleeps after 1 hour without traffic. |
 | [Light Cloud](https://light-cloud.com) | Git-based app and static site hosting. | $1 of usage/mo, 3 server apps (scale to zero), unlimited static sites, no card. |
 | [Nife](https://nife.io) | Deploy apps across cloud, edge and private infrastructure from one control plane. | Free signup. |
+| [Northflank](https://northflank.com/pricing) | Deploy containers, scheduled jobs and databases. | Sandbox includes 2 services, 2 jobs and 1 database. Payment method required. |
 | [Pantheon](https://pantheon.io) | WP/Drupal PaaS. | Dev sites free. |
 | [Peon](https://peon.sh) | Open-source self-hostable Docker PaaS (Vercel/Heroku alternative). | Self-host free (MIT). |
 | [Prisma](https://www.prisma.io/) | Developer platform for TypeScript apps: managed Postgres, app hosting and an ORM. | Compute: 1M requests, 360 GB-hours, 4 vCPU-hours, 10 GB bandwidth/mo. Postgres: 50 databases, 2 GB, 200k operations/mo. Scales to zero, no card. |
+| [PythonAnywhere](https://www.pythonanywhere.com/pricing/) | Python web hosting with browser consoles. | 1 web app on a PythonAnywhere subdomain, 2 consoles and restricted outbound internet access. |
 | [Qoddi](https://qoddi.com) | Heroku-like PaaS. | 1 app free. |
 | [Raven Host](https://ravenhost.space) | Discord bot & app hosting. | 24/7, 75% CPU / 1 GB / 5 GB, free forever. |
 | [Render](https://render.com) | App & DB hosting. | 750 hrs/mo. |
+| [shinyapps.io](https://www.shinyapps.io/) | Publish interactive Shiny dashboards. | 5 applications sharing 25 active hours/month. |
 | [SnapDeploy](https://snapdeploy.dev) | Docker container hosting on AWS. | 4 containers, 100 hrs/mo, no card. |
 | [SourceForge](https://sourceforge.net) | OSS hosting. | Unlimited projects. |
 | [StormKit](https://stormkit.io) | App deploy platform. | Unlimited sites. |
+| [Streamlit Community Cloud](https://streamlit.io/cloud) | Deploy Python data apps from GitHub. | Free hosting for public Streamlit apps. |
+| [Supabase](https://supabase.com/pricing) | PostgreSQL backend with authentication and file storage. | 2 active projects, 500 MB database per project. Free projects pause after 1 week of inactivity. |
 | [Uppcoder](https://portal.uppcoder.com) | App hosting with its own database, VS Code in the browser and SSH. | 1 app + PostgreSQL, MySQL or MariaDB, 2 GB RAM, 2 GB disk, own HTTPS address, does not sleep, no expiry, no card. |
 | [Zenavo](https://www.zenavo.app) | Deploys Git or Docker apps to your own VPS over SSH. | Free plan requires bringing your own VPS; paid from $5/month. |
 
@@ -146,8 +158,11 @@ Functions and edge compute billed per request.
 | Service | Description | Free Tier Highlights |
 |---|---|---|
 | [AWS Lambda](https://aws.amazon.com/lambda) | Serverless compute. | 1M req/month. |
+| [Azure Functions](https://azure.microsoft.com/en-us/pricing/details/functions/) | Event-driven functions on Azure. | Consumption plan includes 1 million requests and 400,000 GB-seconds/month per pay-as-you-go subscription. Overage charges apply. |
 | [Cloudflare Workers](https://workers.cloudflare.com) | Edge compute. | 100k req/day. |
+| [Fastly Compute](https://www.fastly.com/pricing) | Run WebAssembly applications at the edge. | 10 million Compute requests and 100 million vCPU milliseconds/month. Additional usage is billed. |
 | [Firebase Functions](https://firebase.google.com/products/functions) | Serverless backend. | Free invocations. |
+| [Google Cloud Run](https://cloud.google.com/run/pricing) | Run containers that scale to zero between requests. | Request-based billing includes 2 million requests/month per billing account. CPU and memory limits also apply. |
 
 <div align="right"><a href="#top">↑ Back to top</a></div>
 
@@ -178,13 +193,20 @@ Visual site and app builders with hosting included.
 
 | Service | Description | Free Tier Highlights |
 |---|---|---|
+| [Anvil](https://anvil.works/pricing) | Build Python web apps with a visual editor. | Unlimited cloud-hosted apps with Anvil branding. |
+| [Appsmith](https://www.appsmith.com/pricing) | Build internal tools connected to databases and APIs. | Up to 5 cloud users and 5 workspaces. |
 | [Benchlight](https://benchlight.dev) | Website builder and host for small businesses; also works from Claude. | 1 site up to 10 MB on a benchlight.page address with a small credit, no card. Custom domains are paid. |
 | [Bubble](https://bubble.io) | No-code app builder. | Unlimited apps. |
+| [Carrd](https://carrd.co) | Build responsive one-page sites. | Up to 3 sites per account. Custom domains require Pro. |
 | [Figment.so](https://figment.so/) | Figma-to-website publishing plugin. | Free figment.so subdomain hosting with a badge; no card required. Custom domains and HTML/CSS export are paid. |
+| [Framer](https://www.framer.com/pricing) | Design and publish websites with a visual CMS. | 10 CMS collections, 5 MB file uploads. A custom domain requires a paid plan. |
 | [Krut AI](https://krut.ai) | AI app builder: describe a web app in plain English and it builds and hosts a full-stack Next.js app with sign-in and a PostgreSQL database. | 1 published app with HTTPS on a krut.ai address or your own domain (custom domain included), plus a ₹1,000 welcome credit and a daily building allowance. |
+| [Retool](https://retool.com/pricing) | Build internal apps and automate workflows. | Free workspace for up to 5 users. |
 | [Tilda](https://tilda.cc) | Block-based builder. | 1 site, 50 pages. |
 | [Versoly](https://versoly.com) | SaaS site builder. | Unlimited sites (no custom domain). |
+| [Webflow](https://webflow.com/pricing) | Design and host sites with a visual editor. | 2 static pages on a webflow.io subdomain, 1 GB bandwidth and 50 form submissions. |
 | [Wix](https://wix.com) | Drag-drop builder. | 500 MB storage. |
+| [WordPress.com](https://wordpress.com/support/space-upgrade/) | Hosted WordPress sites and blogs. | 1 GB of storage for a new free site. |
 
 <div align="right"><a href="#top">↑ Back to top</a></div>
 
