@@ -49,7 +49,7 @@ Not sure where to start? Popular picks by use case:
 | [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
 | [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 7 |
 | [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 4 |
-| **Total** | **84** |
+| **Total** | **85** |
 <!-- CATEGORY_STATS_END -->
 
 ---
