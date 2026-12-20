@@ -174,7 +174,7 @@ These services did not return a clean response. Please verify before relying on 
 | ⏱️ Timeout | No response within 20 seconds. |
 | ❔ Unknown | Response could not be classified. |
 
-Checks run monthly and after each merged PR, with one HTTP request per homepage from a GitHub Actions runner. Failures are retried once after 5 seconds. Results can include false alarms from rate limits, maintenance or bot protection. A homepage being up does **not** confirm the free tier still exists.
+Checks run monthly and when the README or status workflow changes on `main`, with one HTTP request per homepage from a GitHub Actions runner. Failures are retried once after 5 seconds. Results can include false alarms from rate limits, maintenance or bot protection. A homepage being up does **not** confirm the free tier still exists.
 
 </details>
 

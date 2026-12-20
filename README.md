@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🌟 Free Web Hosting Gems 2026
+# <img src="assets/mark.svg" width="32" height="32" align="absmiddle" alt=""> Free Web Hosting Gems 2026
 
 **A community-curated list of free hosting for static sites, full-stack apps, serverless, VPS and no-code builders.**
 

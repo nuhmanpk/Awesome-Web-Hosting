@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awesome Web Hosting — Free hosting directory</title>
+  <meta name="description" content="Explore community-curated hosting providers for static sites, full-stack apps, serverless functions, VPS and more. Search free tier limits and save your favorites.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="assets/mark.svg" width="33" height="33" alt="">Awesome Web Hosting</a>
+      <nav>
+        <a href="#directory">Directory</a>
+        <a href="#saved"><svg><use href="assets/icons.svg#bookmark"/></svg>Saved</a>
+        <a href="#status"><svg><use href="assets/icons.svg#activity"/></svg>Status</a>
+      </nav>
+      <button id="theme" aria-label="Switch theme"><svg><use href="assets/icons.svg#moon"/></svg></button>
+      <a class="github" href="https://github.com/nuhmanpk/Awesome-Web-Hosting" target="_blank" rel="noopener">
+        <svg class="solid"><use href="assets/icons.svg#github"/></svg><span>Star on GitHub</span>
+      </a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="art" src="assets/hosting.svg" alt="">
+        <div class="intro">
+          <div class="eyebrow"><svg><use href="assets/icons.svg#sparkles"/></svg>Community curated</div>
+          <h1>Find <em>free hosting.</em></h1>
+          <p>Explore <strong id="total"></strong> hosting providers for your next project.</p>
+          <label class="search">
+            <svg><use href="assets/icons.svg#search"/></svg>
+            <input type="search" aria-label="Search hosting providers" placeholder="Search providers or features…">
+            <kbd>/</kbd>
+          </label>
+        </div>
+      </div>
+    </section>
+    <section class="wrap directory">
+      <div id="filters" role="group" aria-label="Categories"></div>
+      <div class="tools">
+        <h2 aria-live="polite">All providers</h2>
+        <label class="sort">
+          <svg><use href="assets/icons.svg#arrow-up-down"/></svg>
+          <select aria-label="Sort providers">
+            <option value="featured">Featured</option>
+            <option value="az">Name A–Z</option>
+            <option value="za">Name Z–A</option>
+          </select>
+          <svg><use href="assets/icons.svg#chevron-down"/></svg>
+        </label>
+        <div class="views" role="group" aria-label="View">
+          <button aria-label="Grid view" data-view="grid"><svg><use href="assets/icons.svg#layout-grid"/></svg></button>
+          <button aria-label="List view" data-view="list"><svg><use href="assets/icons.svg#list"/></svg></button>
+        </div>
+      </div>
+      <p id="report" hidden></p>
+      <p id="notice" role="status">Loading providers…</p>
+      <noscript>Enable JavaScript or <a href="https://github.com/nuhmanpk/Awesome-Web-Hosting">browse the directory on GitHub</a>.</noscript>
+      <div id="results"></div>
+      <div id="empty" hidden><p></p><button>Show all providers</button></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="CONTRIBUTING.html">Contribute</a>
+    <a href="CONTRIBUTORS.html">Contributors</a>
+    <a href="#">Back to top ↑</a>
+  </footer>
+</body>
+</html>
