@@ -202,6 +202,7 @@ Visual site and app builders with hosting included.
 | [Framer](https://www.framer.com/pricing) | Design and publish websites with a visual CMS. | 10 CMS collections, 5 MB file uploads. A custom domain requires a paid plan. |
 | [Krut AI](https://krut.ai) | AI app builder: describe a web app in plain English and it builds and hosts a full-stack Next.js app with sign-in and a PostgreSQL database. | 1 published app with HTTPS on a krut.ai address or your own domain (custom domain included), plus a ₹1,000 welcome credit and a daily building allowance. |
 | [Retool](https://retool.com/pricing) | Build internal apps and automate workflows. | Free workspace for up to 5 users. |
+| [Seele AI](https://www.seeles.ai/) | Build games from text prompts and publish them on the web. | Web publishing and 360 starter Koins on sign-in. Further edits may require a subscription. |
 | [Tilda](https://tilda.cc) | Block-based builder. | 1 site, 50 pages. |
 | [Versoly](https://versoly.com) | SaaS site builder. | Unlimited sites (no custom domain). |
 | [Webflow](https://webflow.com/pricing) | Design and host sites with a visual editor. | 2 static pages on a webflow.io subdomain, 1 GB bandwidth and 50 form submissions. |
