@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-96%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-107-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-96%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-108-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-20 16:57 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-21 11:17 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **100** | **0** | **3** | **0** | **4** | **0** | **0** |
+| **101** | **0** | **3** | **0** | **3** | **1** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -31,13 +31,13 @@ These services did not return a clean response. Please verify before relying on 
 | [Vultr](https://vultr.com) | ☁️ VPS & Cloud Infrastructure | 🛡️ Blocked | `403` | Site is up but refused the automated check (bot protection). |
 | [Drive to Web](https://drv.tw) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Fenix Web Server](https://fenixwebserver.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
-| [Pagekite](https://pagekite.net) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
+| [Deployka](https://deployka.dev) | 🔧 Full-Stack Platforms | ⏱️ Timeout | `000` | No response within 20 seconds, twice. |
 
 ## 🗂️ By Category
 
 <details>
-<summary><b>🌐 Static Site Hosting</b> — ⚠️ 34/36 online</summary>
+<summary><b>🌐 Static Site Hosting</b> — ⚠️ 35/36 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -64,7 +64,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Nippy](https://nippy.host) | 🟢 Online | `200` |
 | [OneClickLive](https://oneclicklive.app) | 🟢 Online | `200` |
 | [Pagehaus](https://pagehaus.app) | 🟢 Online | `200` |
-| [Pagekite](https://pagekite.net) | ⚠️ Error | `000` |
+| [Pagekite](https://pagekite.net) | 🟢 Online | `200` |
 | [PandaStack](https://www.pandastack.io) | 🟢 Online | `200` |
 | [PreviewShip](https://previewship.com) | 🟢 Online | `200` |
 | [Read the Docs](https://readthedocs.org) | 🟢 Online | `200` |
@@ -81,7 +81,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 36/39 online</summary>
+<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 35/39 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -94,7 +94,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Convex](https://www.convex.dev/pricing) | 🟢 Online | `200` |
 | [Dada Cloud](https://cloud.dada-tuda.ru/?utm_source=awesome_webhosting) | 🟢 Online | `200` |
 | [Deplexo](https://deplexo.com) | 🟢 Online | `200` |
-| [Deployka](https://deployka.dev) | 🟢 Online | `200` |
+| [Deployka](https://deployka.dev) | ⏱️ Timeout | `000` |
 | [FadeHost](https://fadehost.com/app-hosting/) | 🟢 Online | `200` |
 | [Fenix Web Server](https://fenixwebserver.com) | ⚠️ Error | `000` |
 | [Firebase](https://firebase.google.com) | 🟢 Online | `200` |
@@ -158,7 +158,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 14/14 online</summary>
+<summary><b>🎨 No-Code & Low-Code Builders</b> — ✅ 15/15 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -171,6 +171,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Framer](https://www.framer.com/pricing) | 🟢 Online | `200` |
 | [Krut AI](https://krut.ai) | 🟢 Online | `200` |
 | [Retool](https://retool.com/pricing) | 🟢 Online | `200` |
+| [Seele AI](https://www.seeles.ai/) | 🟢 Online | `200` |
 | [Tilda](https://tilda.cc) | 🟢 Online | `200` |
 | [Versoly](https://versoly.com) | 🟢 Online | `200` |
 | [Webflow](https://webflow.com/pricing) | 🟢 Online | `200` |
