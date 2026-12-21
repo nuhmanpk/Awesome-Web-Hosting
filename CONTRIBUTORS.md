@@ -33,13 +33,15 @@ Everyone who has added, updated or fixed a listing.
 Everyone who starred the repo. Star it to show up here.
 
 <!-- STAR_WALL_START -->
-<sub>264 people</sub>
+<sub>265 people</sub>
 
+<a href="https://github.com/InkDragon" title="InkDragon"><img src="https://avatars.githubusercontent.com/u/3854603?v=4&s=64" width="48" height="48" alt="InkDragon" /></a>
+<a href="https://github.com/zakariasalhi12" title="zakariasalhi12"><img src="https://avatars.githubusercontent.com/u/106976277?v=4&s=64" width="48" height="48" alt="zakariasalhi12" /></a>
+<a href="https://github.com/NOVARIS-AI" title="NOVARIS-AI"><img src="https://avatars.githubusercontent.com/u/346889764?v=4&s=64" width="48" height="48" alt="NOVARIS-AI" /></a>
 <a href="https://github.com/iposho" title="iposho"><img src="https://avatars.githubusercontent.com/u/40692570?v=4&s=64" width="48" height="48" alt="iposho" /></a>
 <a href="https://github.com/Romjan-Ali" title="Romjan-Ali"><img src="https://avatars.githubusercontent.com/u/58651928?v=4&s=64" width="48" height="48" alt="Romjan-Ali" /></a>
 <a href="https://github.com/Roninxll" title="Roninxll"><img src="https://avatars.githubusercontent.com/u/350093243?v=4&s=64" width="48" height="48" alt="Roninxll" /></a>
 <a href="https://github.com/ochre93" title="ochre93"><img src="https://avatars.githubusercontent.com/u/362092425?v=4&s=64" width="48" height="48" alt="ochre93" /></a>
-<a href="https://github.com/scottchoi14" title="scottchoi14"><img src="https://avatars.githubusercontent.com/u/330132954?v=4&s=64" width="48" height="48" alt="scottchoi14" /></a>
 <a href="https://github.com/tadeucbm" title="tadeucbm"><img src="https://avatars.githubusercontent.com/u/73614098?v=4&s=64" width="48" height="48" alt="tadeucbm" /></a>
 <a href="https://github.com/chandanmendiratta" title="chandanmendiratta"><img src="https://avatars.githubusercontent.com/u/71848326?v=4&s=64" width="48" height="48" alt="chandanmendiratta" /></a>
 <a href="https://github.com/WikioApps" title="WikioApps"><img src="https://avatars.githubusercontent.com/u/336784623?v=4&s=64" width="48" height="48" alt="WikioApps" /></a>
@@ -143,7 +145,7 @@ Everyone who starred the repo. Star it to show up here.
 <a href="https://github.com/nemiya1" title="nemiya1"><img src="https://avatars.githubusercontent.com/u/176787695?v=4&s=64" width="48" height="48" alt="nemiya1" /></a>
 <a href="https://github.com/Kyodaina" title="Kyodaina"><img src="https://avatars.githubusercontent.com/u/28670967?v=4&s=64" width="48" height="48" alt="Kyodaina" /></a>
 <a href="https://github.com/saurabh247" title="saurabh247"><img src="https://avatars.githubusercontent.com/u/53469335?v=4&s=64" width="48" height="48" alt="saurabh247" /></a>
-<a href="https://github.com/leo-slater" title="leo-slater"><img src="https://avatars.githubusercontent.com/u/120620487?v=4&s=64" width="48" height="48" alt="leo-slater" /></a>
+<a href="https://github.com/godlyshart" title="godlyshart"><img src="https://avatars.githubusercontent.com/u/120620487?v=4&s=64" width="48" height="48" alt="godlyshart" /></a>
 <a href="https://github.com/renantamashiro" title="renantamashiro"><img src="https://avatars.githubusercontent.com/u/46546699?v=4&s=64" width="48" height="48" alt="renantamashiro" /></a>
 <a href="https://github.com/ivmm" title="ivmm"><img src="https://avatars.githubusercontent.com/u/2120462?v=4&s=64" width="48" height="48" alt="ivmm" /></a>
 <a href="https://github.com/kerta1n" title="kerta1n"><img src="https://avatars.githubusercontent.com/u/36344851?v=4&s=64" width="48" height="48" alt="kerta1n" /></a>
@@ -268,7 +270,6 @@ Everyone who starred the repo. Star it to show up here.
 <a href="https://github.com/YW5uaWth" title="YW5uaWth"><img src="https://avatars.githubusercontent.com/u/137914274?v=4&s=64" width="48" height="48" alt="YW5uaWth" /></a>
 <a href="https://github.com/MiliScripts" title="MiliScripts"><img src="https://avatars.githubusercontent.com/u/110184758?v=4&s=64" width="48" height="48" alt="MiliScripts" /></a>
 <a href="https://github.com/wq90" title="wq90"><img src="https://avatars.githubusercontent.com/u/65836929?v=4&s=64" width="48" height="48" alt="wq90" /></a>
-<a href="https://github.com/hexadecimal233" title="hexadecimal233"><img src="https://avatars.githubusercontent.com/u/62250232?v=4&s=64" width="48" height="48" alt="hexadecimal233" /></a>
 <a href="https://github.com/shadowro14" title="shadowro14"><img src="https://avatars.githubusercontent.com/u/47087562?v=4&s=64" width="48" height="48" alt="shadowro14" /></a>
 <a href="https://github.com/jamiuabdulkareem" title="jamiuabdulkareem"><img src="https://avatars.githubusercontent.com/u/106557387?v=4&s=64" width="48" height="48" alt="jamiuabdulkareem" /></a>
 <a href="https://github.com/space-esquire" title="space-esquire"><img src="https://avatars.githubusercontent.com/u/106498163?v=4&s=64" width="48" height="48" alt="space-esquire" /></a>
@@ -306,8 +307,12 @@ Everyone who starred the repo. Star it to show up here.
 ## 🍴 Fork Wall
 
 <!-- FORK_WALL_START -->
-<sub>65 people</sub>
+<sub>69 people</sub>
 
+<a href="https://github.com/AleksChen" title="AleksChen"><img src="https://avatars.githubusercontent.com/u/65015793?v=4&s=64" width="48" height="48" alt="AleksChen" /></a>
+<a href="https://github.com/ShcoderDev" title="ShcoderDev"><img src="https://avatars.githubusercontent.com/u/195642450?v=4&s=64" width="48" height="48" alt="ShcoderDev" /></a>
+<a href="https://github.com/starpopagent" title="starpopagent"><img src="https://avatars.githubusercontent.com/u/358854055?v=4&s=64" width="48" height="48" alt="starpopagent" /></a>
+<a href="https://github.com/NOVARIS-AI" title="NOVARIS-AI"><img src="https://avatars.githubusercontent.com/u/346889764?v=4&s=64" width="48" height="48" alt="NOVARIS-AI" /></a>
 <a href="https://github.com/vikrantd" title="vikrantd"><img src="https://avatars.githubusercontent.com/u/7117958?v=4&s=64" width="48" height="48" alt="vikrantd" /></a>
 <a href="https://github.com/erickfogtman" title="erickfogtman"><img src="https://avatars.githubusercontent.com/u/78807021?v=4&s=64" width="48" height="48" alt="erickfogtman" /></a>
 <a href="https://github.com/simon-vasconcelos-lee" title="simon-vasconcelos-lee"><img src="https://avatars.githubusercontent.com/u/13237695?v=4&s=64" width="48" height="48" alt="simon-vasconcelos-lee" /></a>
