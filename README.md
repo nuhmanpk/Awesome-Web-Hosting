@@ -47,9 +47,9 @@ Not sure where to start? Popular picks by use case:
 | [🔧 Full-Stack Platforms](#-full-stack-platforms) | 39 |
 | [⚡ Serverless & Edge](#-serverless--edge) | 6 |
 | [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
-| [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 14 |
+| [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 15 |
 | [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 4 |
-| **Total** | **107** |
+| **Total** | **108** |
 <!-- CATEGORY_STATS_END -->
 
 ---
