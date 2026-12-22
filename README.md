@@ -75,6 +75,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [GitLab Pages](https://gitlab.com) | CI-based hosting. | Unlimited projects. |
 | [harvis.dev](https://harvis.dev) | Zero-setup static hosting: run npx harvis or drag a folder in and get a live URL in seconds. CLI, drag-and-drop, HTTP API and MCP server for AI agents; built-in form handling. | Free for small sites, no signup for first deploy. |
 | [host-html](https://host-html.com) | API-first hosting site for static HTML pages, with password protection, analytics and other paid features. | 5 sites, 1 MB storage per site, no card. |
+| [Hostilo](https://hostilo.app) | Static hosting for pages made with AI: paste HTML, upload a ZIP, or publish from Claude or ChatGPT over MCP. REST API, contact forms, version history. | 5 sites, 50 MB storage, 50 form messages/mo, HTTPS on hostilo.page, small badge; sites pause after 30 days without activity; no card. |
 | [Hostman](https://hostman.com) | Git-based hosting. | 3 static sites. |
 | [Hugging Face Static Spaces](https://huggingface.co/docs/hub/spaces-overview) | Host HTML and JavaScript demos. | Static Spaces are free. Gradio and Docker Spaces require a paid plan. |
 | [Kinsta Static Hosting](https://kinsta.com) | Premium static CDN. | 100 sites. |
