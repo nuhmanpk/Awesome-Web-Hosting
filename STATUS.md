@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-96%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-108-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-109-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-21 11:17 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-22 10:34 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **101** | **0** | **3** | **0** | **3** | **1** | **0** |
+| **103** | **0** | **3** | **0** | **3** | **0** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -32,12 +32,11 @@ These services did not return a clean response. Please verify before relying on 
 | [Drive to Web](https://drv.tw) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Fenix Web Server](https://fenixwebserver.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
-| [Deployka](https://deployka.dev) | 🔧 Full-Stack Platforms | ⏱️ Timeout | `000` | No response within 20 seconds, twice. |
 
 ## 🗂️ By Category
 
 <details>
-<summary><b>🌐 Static Site Hosting</b> — ⚠️ 35/36 online</summary>
+<summary><b>🌐 Static Site Hosting</b> — ⚠️ 36/37 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -56,6 +55,7 @@ These services did not return a clean response. Please verify before relying on 
 | [GitLab Pages](https://gitlab.com) | 🟢 Online | `200` |
 | [harvis.dev](https://harvis.dev) | 🟢 Online | `200` |
 | [host-html](https://host-html.com) | 🟢 Online | `200` |
+| [Hostilo](https://hostilo.app) | 🟢 Online | `200` |
 | [Hostman](https://hostman.com) | 🟢 Online | `200` |
 | [Hugging Face Static Spaces](https://huggingface.co/docs/hub/spaces-overview) | 🟢 Online | `200` |
 | [Kinsta Static Hosting](https://kinsta.com) | 🟢 Online | `200` |
@@ -81,7 +81,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 35/39 online</summary>
+<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 36/39 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -94,7 +94,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Convex](https://www.convex.dev/pricing) | 🟢 Online | `200` |
 | [Dada Cloud](https://cloud.dada-tuda.ru/?utm_source=awesome_webhosting) | 🟢 Online | `200` |
 | [Deplexo](https://deplexo.com) | 🟢 Online | `200` |
-| [Deployka](https://deployka.dev) | ⏱️ Timeout | `000` |
+| [Deployka](https://deployka.dev) | 🟢 Online | `200` |
 | [FadeHost](https://fadehost.com/app-hosting/) | 🟢 Online | `200` |
 | [Fenix Web Server](https://fenixwebserver.com) | ⚠️ Error | `000` |
 | [Firebase](https://firebase.google.com) | 🟢 Online | `200` |
