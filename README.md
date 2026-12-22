@@ -161,6 +161,7 @@ Functions and edge compute billed per request.
 | [AWS Lambda](https://aws.amazon.com/lambda) | Serverless compute. | 1M req/month. |
 | [Azure Functions](https://azure.microsoft.com/en-us/pricing/details/functions/) | Event-driven functions on Azure. | Consumption plan includes 1 million requests and 400,000 GB-seconds/month per pay-as-you-go subscription. Overage charges apply. |
 | [Cloudflare Workers](https://workers.cloudflare.com) | Edge compute. | 100k req/day. |
+| [Deno Deploy](https://deno.com/deploy) | Global serverless platform for JavaScript and TypeScript apps | 1M requests/month, 20 GiB transfer |
 | [Fastly Compute](https://www.fastly.com/pricing) | Run WebAssembly applications at the edge. | 10 million Compute requests and 100 million vCPU milliseconds/month. Additional usage is billed. |
 | [Firebase Functions](https://firebase.google.com/products/functions) | Serverless backend. | Free invocations. |
 | [Google Cloud Run](https://cloud.google.com/run/pricing) | Run containers that scale to zero between requests. | Request-based billing includes 2 million requests/month per billing account. CPU and memory limits also apply. |
