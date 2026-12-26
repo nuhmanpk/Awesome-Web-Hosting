@@ -229,6 +229,7 @@ Free hosting built and run by **solo devs and small hobby teams**. Made somethin
 | [Handoff](https://handoff.host) | Upload an HTML, Markdown or image file and get a link at handoff.host/@you/slug. Uploading again to the same slug makes a new version at the same link; older versions stay at /v/1/, /v/2/. Dashboard upload, REST API and an agent skill. | 5 files, 2 MB pages, 5 MB images, small Handoff bar on shared pages; account needed to upload, no card. |
 | [King's Domain](https://kingsdomain.uk) | Discord bot hosting for Node.js and Python, and Minecraft servers. Small UK host. | 1 bot or Minecraft server per person. Bot: 512 MB RAM, half a CPU core, 2 GB storage, 1 backup. No card, nothing to renew. Needs Discord membership, limited places, non-commercial use. Unused servers stop after 7 days and are deleted after 21 (from 10 January 2027). |
 | [Stacktree](https://stacktr.ee) | Private links for HTML pages. Upload a file, or have an AI assistant publish it over MCP or the REST API. Every link is unguessable and can carry a passcode. | 3 pages, 25 MB per page, each live 7 days; a first page with no account lasts 24 hours. |
+| [Tinyworks](https://tinyworks.io) | Put an HTML file, a ZIP, a PDF or a page from Claude or ChatGPT online, and edit it with AI. | 1 website up to 5 MB, no end date, no card. Shows a small badge, not shown in search engines. |
 
 **Built a free host?** [Add yours](CONTRIBUTING.md#-indie--hobby-projects): one row, in alphabetical order, via a pull request.
 
