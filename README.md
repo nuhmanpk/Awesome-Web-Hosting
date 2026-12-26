@@ -48,8 +48,8 @@ Not sure where to start? Popular picks by use case:
 | [⚡ Serverless & Edge](#-serverless--edge) | 7 |
 | [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
 | [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 15 |
-| [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 4 |
-| **Total** | **110** |
+| [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 5 |
+| **Total** | **111** |
 <!-- CATEGORY_STATS_END -->
 
 ---
