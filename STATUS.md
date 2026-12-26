@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-112-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-113-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-26 07:37 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-26 07:38 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **106** | **0** | **3** | **0** | **3** | **0** | **0** |
+| **107** | **0** | **3** | **0** | **3** | **0** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -182,7 +182,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🧪 Indie & Hobby Projects</b> — ✅ 6/6 online</summary>
+<summary><b>🧪 Indie & Hobby Projects</b> — ✅ 7/7 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -190,6 +190,7 @@ These services did not return a clean response. Please verify before relying on 
 | [droply](https://droply.so) | 🟢 Online | `200` |
 | [Handoff](https://handoff.host) | 🟢 Online | `200` |
 | [King's Domain](https://kingsdomain.uk) | 🟢 Online | `200` |
+| [Sobolak Hosting](https://sobolak.org) | 🟢 Online | `200` |
 | [Stacktree](https://stacktr.ee) | 🟢 Online | `200` |
 | [Tinyworks](https://tinyworks.io) | 🟢 Online | `200` |
 
