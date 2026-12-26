@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-113-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-96%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-114-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-26 07:38 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-26 18:08 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **107** | **0** | **3** | **0** | **3** | **0** | **0** |
+| **107** | **0** | **3** | **0** | **4** | **0** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -31,6 +31,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Vultr](https://vultr.com) | ☁️ VPS & Cloud Infrastructure | 🛡️ Blocked | `403` | Site is up but refused the automated check (bot protection). |
 | [Drive to Web](https://drv.tw) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Fenix Web Server](https://fenixwebserver.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
+| [Freehostia](https://freehostia.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 
 ## 🗂️ By Category
@@ -81,7 +82,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 36/39 online</summary>
+<summary><b>🔧 Full-Stack Platforms</b> — ⚠️ 35/39 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -99,7 +100,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Fenix Web Server](https://fenixwebserver.com) | ⚠️ Error | `000` |
 | [Firebase](https://firebase.google.com) | 🟢 Online | `200` |
 | [FreeFlarum](https://freeflarum.com) | 🟢 Online | `200` |
-| [Freehostia](https://freehostia.com) | 🟢 Online | `200` |
+| [Freehostia](https://freehostia.com) | ⚠️ Error | `000` |
 | [FreeHostingNoAds](https://freehostingnoads.net) | 🟢 Online | `200` |
 | [Gigalixir](https://www.gigalixir.com/pricing) | 🟢 Online | `200` |
 | [HelioHost](https://heliohost.org) | 🟢 Online | `200` |
@@ -182,7 +183,7 @@ These services did not return a clean response. Please verify before relying on 
 </details>
 
 <details>
-<summary><b>🧪 Indie & Hobby Projects</b> — ✅ 7/7 online</summary>
+<summary><b>🧪 Indie & Hobby Projects</b> — ✅ 8/8 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -190,6 +191,7 @@ These services did not return a clean response. Please verify before relying on 
 | [droply](https://droply.so) | 🟢 Online | `200` |
 | [Handoff](https://handoff.host) | 🟢 Online | `200` |
 | [King's Domain](https://kingsdomain.uk) | 🟢 Online | `200` |
+| [Kiwifold](https://kiwifold.com) | 🟢 Online | `200` |
 | [Sobolak Hosting](https://sobolak.org) | 🟢 Online | `200` |
 | [Stacktree](https://stacktr.ee) | 🟢 Online | `200` |
 | [Tinyworks](https://tinyworks.io) | 🟢 Online | `200` |
